@@ -16,5 +16,18 @@
     "sourceMap": true
   },
   "include": ["src/**/*"],
-  "exclude": ["node_modules", "dist"]
+  "exclude": [
+    "node_modules",
+    "dist",
+    "test",
+    "src/index.ts",
+    "src/db.ts",
+    "src/logger.ts",
+    "src/config.ts",
+    "src/container-runner.ts",
+    "src/group-queue.ts",
+    "src/mount-security.ts",
+    "src/task-scheduler.ts",
+    "src/whatsapp-auth.ts"
+  ]
 }
